@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
+### DATE: 07-12-2026
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -59,9 +59,18 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1231" height="923" alt="image" src="https://github.com/user-attachments/assets/a5e8a522-8495-4ed1-a659-f915ead157f1" />
 
-### Name: 
-### Register Number:
+<img width="1527" height="1017" alt="image" src="https://github.com/user-attachments/assets/727305d0-e8dc-48f5-ab26-0f92422b1cd9" />
+
+<img width="1382" height="928" alt="image" src="https://github.com/user-attachments/assets/52ffef4f-b935-46c8-973e-9a372fae15bf" />
+
+<img width="1250" height="932" alt="image" src="https://github.com/user-attachments/assets/08cb8451-66bb-4d2a-b9e6-bcd1d19ccd86" />
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b7db3476-daf3-48f0-9cb9-f25fcef58ea3" />
+
+### Name: SHRAVANI M
+### Register Number: 212224230263
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
